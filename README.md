@@ -17,7 +17,7 @@ DeepSeek Harness (DSH) 插件：实时 DeepSeek API 余额与用量面板。
 ## 安装
 
 ```sh
-dsh plugin --profile web add github:<your-account>/dsh-api-usage
+dsh plugin --profile web add github:chenzhexii/dsh-api-usage
 ```
 
 重启 `dsh web` 后，刷新页面即可在侧边栏底部看到小部件。
